@@ -1,0 +1,6 @@
+# Core: nothing needed beyond stdlib for the rules engine + eval runner.
+# These are only needed for the UI and (optional) real LLM extraction.
+
+streamlit>=1.30.0       # UI for claim submission + decision review
+anthropic>=0.39.0       # Claude API client — optional, only used when ANTHROPIC_API_KEY is set
+pytest>=7.0.0           # Test runner
